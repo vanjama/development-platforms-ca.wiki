@@ -1,3 +1,6 @@
+# An Introduction to Database as a Service (DBaaS)
+
+
 >DBaaS stands for "Database as a Service." It's a cloud-based service that provides a database management system over the internet. The service is managed by a third-party provider, which takes care of the technical aspects of maintaining and managing the database. 
 
 With DBaaS, customers can access a database hosted in the cloud, which is managed by a third-party provider, eliminating the need for them to invest in hardware, software, and IT resources to manage their own databases.
